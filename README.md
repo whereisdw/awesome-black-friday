@@ -562,7 +562,7 @@ Annual savings are compared with monthly billing and require upfront payment. Of
   <details>
   <summary><strong>50% off one-time license</strong></summary>
 
-  Runs Jan 1–16, 2027. Save 50% on one-time licenses (1-Mac $9.99 → $5.00, 3-Mac $14.99 → $7.50). 7-day / 5-lid free trial. [Offer details](https://lidnight.app/en/buy/?from=sad-c-bergsd).
+  Runs Jan 1 – Jan 15, 2027 (ends midnight Pacific, Jan 15). Save 50% on one-time licenses (1-Mac $9.99 → $5.00, 3-Mac $14.99 → $7.50). 7-day / 5-lid free trial. [Offer details](https://lidnight.app/en/buy/?from=sad-c-bergsd).
 
   No code needed. The discount applies automatically.
 
